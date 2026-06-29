@@ -1,6 +1,5 @@
 import ReactMarkdown from 'react-markdown';
 import type { ChatMessage } from '../../types';
-import { Citation } from '../Citation/Citation';
 import { MatchedJobs } from '../MatchedJobs/MatchedJobs';
 
 interface MessageProps {
@@ -20,13 +19,6 @@ export const Message = ({ message, onSuggestionClick }: MessageProps) => {
       {isAssistant && message.response ? (
         <div className="chat-message__details">
           <MatchedJobs jobs={message.response.matchedJobs} />
-          <Citation citations={message.response.citations} />
-
-          <div className="response-meta">
-            <span>Confidence</span>
-            <strong>{Math.round(message.response.confidence)}%</strong>
-          </div>
-
           {message.response.followUpQuestions.length > 0 ? (
             <div className="follow-ups">
               <h3>Follow-up Questions</h3>
