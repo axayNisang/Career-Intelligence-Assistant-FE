@@ -1,0 +1,263 @@
+.chat-panel {
+  min-height: 620px;
+}
+
+.suggestions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  background: var(--blue-soft);
+  border: 1px solid #d7e4ff;
+  border-radius: 8px;
+}
+
+.suggestions p {
+  margin: 0;
+  color: #1e3a8a;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.suggestion-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.suggestion-chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 0 12px;
+  color: #1d4ed8;
+  background: #ffffff;
+  border: 1px solid #bfdbfe;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: left;
+}
+
+.chat-thread {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 300px;
+  max-height: 620px;
+  overflow-y: auto;
+  padding: 18px;
+  background: #f9fafb;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.chat-message {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 82%;
+}
+
+.chat-message--user {
+  align-self: flex-end;
+  align-items: flex-end;
+}
+
+.chat-message--assistant {
+  align-self: flex-start;
+}
+
+.chat-message__bubble {
+  padding: 14px 16px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  line-height: 1.6;
+}
+
+.chat-message--user .chat-message__bubble {
+  color: #ffffff;
+  background: var(--blue);
+  border-color: var(--blue);
+}
+
+.chat-message__bubble p {
+  margin: 0 0 10px;
+}
+
+.chat-message__bubble p:last-child {
+  margin-bottom: 0;
+}
+
+.chat-message__bubble ul,
+.chat-message__bubble ol {
+  margin: 8px 0 0;
+  padding-left: 22px;
+}
+
+.chat-message__details {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+.matched-jobs,
+.citations,
+.follow-ups {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.matched-jobs h3,
+.citations h3,
+.follow-ups h3 {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  letter-spacing: 0;
+}
+
+.matched-jobs__list,
+.citations__list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.matched-job-card,
+.citation-card {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.matched-job-card {
+  flex-wrap: wrap;
+}
+
+.matched-job-card__id,
+.matched-job-card__name,
+.matched-job-card__summary,
+.citation-card__source,
+.citation-card__title {
+  margin: 0;
+}
+
+.matched-job-card__id,
+.citation-card__source {
+  font-weight: 800;
+}
+
+.matched-job-card__name,
+.citation-card__title,
+.matched-job-card__summary {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.matched-job-card__score {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.matched-job-card__score span,
+.response-meta span {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.matched-job-card__score strong,
+.response-meta strong {
+  color: var(--blue);
+  font-size: 20px;
+}
+
+.matched-job-card__summary {
+  flex-basis: 100%;
+  line-height: 1.5;
+}
+
+.citation-card__sections {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.citation-card__sections span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  padding: 0 8px;
+  color: #344054;
+  background: #f2f4f7;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.response-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.chat-input {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.chat-input textarea {
+  width: 100%;
+  min-height: 86px;
+  padding: 12px 14px;
+  color: var(--text);
+  resize: vertical;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  line-height: 1.5;
+}
+
+.chat-input textarea:focus {
+  outline: 2px solid #bfdbfe;
+  border-color: var(--blue);
+}
+
+@media (max-width: 760px) {
+  .chat-message {
+    max-width: 100%;
+  }
+
+  .chat-input,
+  .matched-job-card,
+  .citation-card,
+  .response-meta {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .matched-job-card__score,
+  .citation-card__sections {
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+}

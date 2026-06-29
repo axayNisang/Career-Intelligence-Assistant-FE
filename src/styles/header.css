@@ -1,0 +1,27 @@
+.app-header {
+  display: flex;
+  justify-content: center;
+  padding: 32px 24px 24px;
+  background: #ffffff;
+  border-bottom: 1px solid var(--border);
+}
+
+.app-header > div {
+  width: 100%;
+  max-width: 1120px;
+}
+
+.app-header h1 {
+  margin: 0;
+  color: var(--text);
+  font-size: 32px;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+.app-header p {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.5;
+}

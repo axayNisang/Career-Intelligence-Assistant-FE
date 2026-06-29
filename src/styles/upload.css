@@ -1,0 +1,183 @@
+.upload-card {
+  min-height: 210px;
+}
+
+.file-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 18px;
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.file-summary__name {
+  margin: 0;
+  font-weight: 800;
+  color: var(--text);
+  word-break: break-word;
+}
+
+.file-summary__meta {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  text-transform: capitalize;
+}
+
+.drop-zone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-height: 150px;
+  padding: 24px;
+  text-align: center;
+  background: var(--surface-muted);
+  border: 1px dashed #b8c6d8;
+  border-radius: 8px;
+}
+
+.drop-zone--active {
+  background: var(--blue-soft);
+  border-color: var(--blue);
+}
+
+.drop-zone p {
+  margin: 0;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.drop-zone__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.pending-files {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.pending-files__heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.pending-files__heading p {
+  margin: 0;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.pending-files__heading span {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.pending-files__list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pending-files__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.pending-files__name {
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 700;
+  word-break: break-word;
+}
+
+.pending-files__upload {
+  align-self: flex-start;
+}
+
+.job-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.job-list__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.job-list__id,
+.job-list__name,
+.job-list__label {
+  margin: 0;
+}
+
+.job-list__label {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.job-list__label--spaced {
+  margin-top: 12px;
+}
+
+.job-list__id {
+  margin-top: 4px;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.job-list__name {
+  margin-top: 4px;
+  color: var(--text);
+  font-size: 14px;
+  word-break: break-word;
+}
+
+.job-list__actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 640px) {
+  .file-summary,
+  .job-list__item,
+  .job-list__actions,
+  .pending-files__item,
+  .pending-files__heading {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
