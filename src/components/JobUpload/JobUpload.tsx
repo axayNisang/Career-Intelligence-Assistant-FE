@@ -69,7 +69,7 @@ export const JobUpload = ({ isUploading, error, onUpload }: JobUploadProps) => {
     <section className="panel upload-card">
       <div className="section-heading">
         <div>
-          <h2>Job Upload</h2>
+          <h2>Upload Job Descriptions</h2>
           <p>Select multiple job descriptions, then upload them in one request.</p>
         </div>
         {pendingFiles.length > 0 ? <span className="count-badge">{pendingFiles.length}</span> : null}

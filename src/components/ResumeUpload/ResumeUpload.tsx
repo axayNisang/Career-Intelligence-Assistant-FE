@@ -28,7 +28,7 @@ export const ResumeUpload = ({ resume, isUploading, error, onUpload }: ResumeUpl
       <div className="section-heading">
         <div>
           <h2>Resume Upload</h2>
-          <p>PDF, DOCX, or TXT</p>
+          <p>PDF only</p>
         </div>
         <button className="button button--secondary" type="button" onClick={() => inputRef.current?.click()} disabled={isUploading}>
           {resume ? 'Replace Resume' : 'Browse File'}
